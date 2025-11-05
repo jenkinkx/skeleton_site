@@ -1,0 +1,4 @@
+/* Ensure logout looks like other links and inline */
+#logout-form { display: inline; }
+#logout-form button { padding: 0; margin: 0; }
+
